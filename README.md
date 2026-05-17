@@ -77,5 +77,4 @@ This project is licensed under the MIT License.
 ---
 
 ### 追加のカスタマイズのヒント
-もし今後、効果音（SE）を追加した場合は、上記の「外部リソースの配置」の項目に `correct.wav` や `miss.wav` の説明を追記すると、さらに親切なREADMEになります！<img width="998" height="786" alt="スクリーンショット 2026-05-17 165302" src="https://github.com/user-attachments/assets/436e9d5e-82a3-4569-9b97-95111d883e67" />
-<img width="998" height="786" alt="スクリーンショット 2026-05-17 165302" src="https://github.com/user-attachments/assets/22a8efeb-b144-4f24-b72e-cf58fc03684f" />
+もし今後、効果音（SE）を追加した場合は、上記の「外部リソースの配置」の項目に `correct.wav` や `miss.wav` の説明を追記すると、さらに親切なREADMEになります！
